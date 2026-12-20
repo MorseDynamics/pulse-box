@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+hardware/source/out/*
+!hardware/source/out/.gitkeep
+.DS_Store
+Thumbs.db
